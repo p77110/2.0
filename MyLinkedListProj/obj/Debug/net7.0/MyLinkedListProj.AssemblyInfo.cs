@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("MyLinkedListProj")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+3eb5252ce3820399fa8453a7460b26e2e672aed8")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+cce1ba0a08c718ced9ac100a909fb04d21044a08")]
 [assembly: System.Reflection.AssemblyProductAttribute("MyLinkedListProj")]
 [assembly: System.Reflection.AssemblyTitleAttribute("MyLinkedListProj")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
